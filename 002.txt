@@ -1,0 +1,31 @@
+# Niqow | Engineering Growth.
+
+Niqow is a software engineering and technology company focused on building scalable digital solutions for businesses.
+
+## Our Services
+
+- Custom Software Development
+- E-commerce & Marketplace Development
+- Web & Mobile Applications
+- Artificial Intelligence & Automation
+- Enterprise & Educational Platforms
+- Technical SEO & Digital Growth
+
+## Our Technologies
+
+Python · Django · Rust · React · Flutter · PostgreSQL · Redis · Docker
+
+## Our Mission
+
+We build reliable, secure, and scalable software that solves real business challenges.
+
+## Contact Us
+
+- Website: [Niqow](https://niqow.ir/)
+- Email: info@niqow.ir
+
+---
+
+**NIQOW — Engineering Growth.**
+
+SOFTWARE & TECHNOLOGY
